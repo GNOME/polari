@@ -4,24 +4,25 @@
 # Andika Triwidada <andika@gmail.com>, 2014, 2016
 # Sendy Aditya Suryana <sendzation@gmail.com>, 2015
 # Kukuh Syafaat <kukuhsyafaat@gnome.org>, 2017-2021, 2023-2024
+# Herpiko Dwi Aguno <herpiko@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: polari master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/polari/issues\n"
-"POT-Creation-Date: 2024-02-03 18:21+0000\n"
-"PO-Revision-Date: 2024-02-06 11:15+0700\n"
-"Last-Translator: Kukuh Syafaat <kukuhsyafaat@gnome.org>\n"
+"POT-Creation-Date: 2026-05-31 15:27+0000\n"
+"PO-Revision-Date: 2026-11-28 18:12+0000\n"
+"Last-Translator: Herpiko Dwi Aguno <herpiko@gmail.com>\n"
 "Language-Team: Indonesian <gnome-l10n-id@googlegroups.com>\n"
 "Language: id\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural= n!=1;\n"
-"X-Generator: Poedit 3.4.2\n"
+"X-Generator: pelokalan.blankon.id\n"
 
 #: data/metainfo/org.gnome.Polari.metainfo.xml.in:12
-#: data/org.gnome.Polari.desktop.in:3 data/resources/main-window.ui:45
-#: src/roomStack.js:279
+#: data/org.gnome.Polari.desktop.in:2 data/ui/main-window.ui:45
+#: src/roomStack.js:278
 msgid "Polari"
 msgstr "Polari"
 
@@ -29,11 +30,13 @@ msgstr "Polari"
 msgid "Talk to people on IRC"
 msgstr "Mengobrol dengan orang lain di IRC"
 
-#: data/metainfo/org.gnome.Polari.metainfo.xml.in:26
+#. developer_name tag deprecated with Appstream 1.0
+#: data/metainfo/org.gnome.Polari.metainfo.xml.in:28
+#: data/metainfo/org.gnome.Polari.metainfo.xml.in:30
 msgid "Florian Müllner"
 msgstr "Florian Müllner"
 
-#: data/metainfo/org.gnome.Polari.metainfo.xml.in:56
+#: data/metainfo/org.gnome.Polari.metainfo.xml.in:66
 msgid ""
 "A simple Internet Relay Chat (IRC) client that is designed to integrate "
 "seamlessly with GNOME; it features a simple and beautiful interface which "
@@ -43,7 +46,7 @@ msgstr ""
 "terintegrasi secara mulus dengan GNOME; ini memiliki fitur antar muka yang "
 "indah dan sederhana yang memungkinkan Anda fokus ke percakapan Anda."
 
-#: data/metainfo/org.gnome.Polari.metainfo.xml.in:61
+#: data/metainfo/org.gnome.Polari.metainfo.xml.in:71
 msgid ""
 "You can use Polari to publicly chat with people in a channel, and to have "
 "private one-to-one conversations. Notifications make sure that you never "
@@ -54,12 +57,12 @@ msgstr ""
 "pribadi. Pemberitahuan memastikan bahwa Anda tak pernah melewatkan suatu "
 "pesan penting."
 
-#: data/org.gnome.Polari.desktop.in:4
+#: data/org.gnome.Polari.desktop.in:3
 msgid "An Internet Relay Chat Client for GNOME"
 msgstr "Suatu Klien Internet Relay Chat untuk GNOME"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/org.gnome.Polari.desktop.in:15
+#: data/org.gnome.Polari.desktop.in:14
 msgid "IRC;Internet;Relay;Chat;"
 msgstr "IRC;Internet;Relay;Chat;"
 
@@ -71,7 +74,7 @@ msgstr "Daftar kanal tersimpan"
 msgid "List of channels to restore on startup"
 msgstr "Daftar kanal yang akan dipulihkan saat awal mula"
 
-#: data/org.gnome.Polari.gschema.xml:18 data/resources/main-window.ui:22
+#: data/org.gnome.Polari.gschema.xml:18 data/ui/main-window.ui:22
 msgid "Run in Background"
 msgstr "Jalankan di Latar Belakang"
 
@@ -147,154 +150,68 @@ msgid ""
 msgstr ""
 "Daftar nama pengguna yang pesan pribadinya tidak menunjukkan pemberitahuan"
 
-#: data/resources/connection-details.ui:20
+#: data/ui/connection-details.ui:20
 msgid "_Server Address"
 msgstr "Alamat _Server"
 
-#: data/resources/connection-details.ui:26
+#: data/ui/connection-details.ui:26
 msgid "Net_work Name"
 msgstr "Nama Jarin_gan"
 
-#: data/resources/connection-details.ui:32
+#: data/ui/connection-details.ui:32
 msgid "Use secure c_onnection"
 msgstr "Gunakan k_oneksi aman"
 
-#: data/resources/connection-details.ui:43
+#: data/ui/connection-details.ui:43
 msgid "_Nickname"
 msgstr "_Nama panggilan"
 
-#: data/resources/connection-details.ui:49
+#: data/ui/connection-details.ui:49
 msgid "_Real Name"
 msgstr "Na_ma Asli"
 
-#: data/resources/connection-properties.ui:22 data/resources/entry-area.ui:104
-#: data/resources/join-room-dialog.ui:28 data/resources/join-room-dialog.ui:130
+#: data/ui/connection-properties.ui:22 data/ui/entry-area.ui:111
+#: data/ui/join-room-dialog.ui:28 data/ui/join-room-dialog.ui:130
 #: src/initialSetup.js:92
 msgid "_Cancel"
 msgstr "_Batal"
 
-#: data/resources/connection-properties.ui:30
+#: data/ui/connection-properties.ui:30
 msgid "_Apply"
 msgstr "Ter_apkan"
 
-#: data/resources/entry-area.ui:44
+#: data/ui/entry-area.ui:44
 msgid "Change nickname"
 msgstr "Ubah nama panggilan"
 
-#: data/resources/entry-area.ui:113
+#: data/ui/entry-area.ui:120
 msgid "_Paste"
 msgstr "Tem_pel"
 
-#: data/resources/help-overlay.ui:19
-msgctxt "shortcut window"
-msgid "General"
-msgstr "Umum"
-
-#: data/resources/help-overlay.ui:22
-msgctxt "shortcut window"
-msgid "Join Room"
-msgstr "Gabung ke Ruang"
-
-#: data/resources/help-overlay.ui:28
-msgctxt "shortcut window"
-msgid "Leave Room"
-msgstr "Tinggalkan Ruang"
-
-#: data/resources/help-overlay.ui:34
-msgctxt "shortcut window"
-msgid "Show Userlist"
-msgstr "Tampilkan Daftar Pengguna"
-
-#: data/resources/help-overlay.ui:40
-msgctxt "shortcut window"
-msgid "Show Emoji Picker"
-msgstr "Tampilkan Pemilih Emoji"
-
-#: data/resources/help-overlay.ui:46
-msgctxt "shortcut window"
-msgid "Show Help"
-msgstr "Tampilkan Bantuan"
-
-#: data/resources/help-overlay.ui:52
-msgctxt "shortcut window"
-msgid "Open Menu"
-msgstr "Buka Menu"
-
-#: data/resources/help-overlay.ui:58
-msgctxt "shortcut window"
-msgid "Quit"
-msgstr "Keluar"
-
-#: data/resources/help-overlay.ui:64
-msgctxt "shortcut window"
-msgid "Keyboard Shortcuts"
-msgstr "Pintasan Papan Tik"
-
-#: data/resources/help-overlay.ui:72
-msgctxt "shortcut window"
-msgid "Navigation"
-msgstr "Navigasi"
-
-#: data/resources/help-overlay.ui:75
-msgctxt "shortcut window"
-msgid "Next Room"
-msgstr "Ruang Selanjutnya"
-
-#: data/resources/help-overlay.ui:81
-msgctxt "shortcut window"
-msgid "Previous Room"
-msgstr "Ruang Sebelumnya"
-
-#: data/resources/help-overlay.ui:87
-msgctxt "shortcut window"
-msgid "Next Room with Unread Messages"
-msgstr "Ruang Selanjutnya dengan Pesan Belum Dibaca"
-
-#: data/resources/help-overlay.ui:93
-msgctxt "shortcut window"
-msgid "Previous Room with Unread Messages"
-msgstr "Ruang Sebelumnya dengan Pesan Belum Dibaca"
-
-#: data/resources/help-overlay.ui:99
-msgctxt "shortcut window"
-msgid "First Room"
-msgstr "Ruang Pertama"
-
-#: data/resources/help-overlay.ui:105
-msgctxt "shortcut window"
-msgid "Last Room"
-msgstr "Ruang Terakhir"
-
-#: data/resources/help-overlay.ui:111
-msgctxt "shortcut window"
-msgid "First – Ninth Room"
-msgstr "Ruang Pertama – Ke Sembilan"
-
-#: data/resources/initial-setup-window.ui:16
+#: data/ui/initial-setup-window.ui:16
 msgid "Polari Setup"
 msgstr "Penyiapan Polari"
 
-#: data/resources/initial-setup-window.ui:43
+#: data/ui/initial-setup-window.ui:43
 msgid "Not connected"
 msgstr "Tidak Tersambung"
 
-#: data/resources/initial-setup-window.ui:44
+#: data/ui/initial-setup-window.ui:44
 msgid "Please connect to the internet to continue the setup."
 msgstr "Sambungkan ke internet untuk melanjutkan penyiapan."
 
-#: data/resources/initial-setup-window.ui:54
-#: data/resources/initial-setup-window.ui:82
+#: data/ui/initial-setup-window.ui:54 data/ui/initial-setup-window.ui:82
 msgid "Welcome to Polari"
 msgstr "Selamat Datang di Polari"
 
-#: data/resources/initial-setup-window.ui:55
+#: data/ui/initial-setup-window.ui:55
 msgid ""
 "Polari is an easy way to chat using IRC. Select a network to get started."
 msgstr ""
 "Polari adalah cara mudah untuk mengobrol menggunakan IRC. Pilih jaringan "
 "untuk memulai."
 
-#: data/resources/initial-setup-window.ui:83
+#: data/ui/initial-setup-window.ui:83
 msgid ""
 "Select rooms you want to connect to. You can add more networks and rooms "
 "later, by clicking the + button."
@@ -302,323 +219,345 @@ msgstr ""
 "Pilih ruang yang ingin Anda sambungkan. Anda dapat menambahkan lebih banyak "
 "jaringan dan ruangan nanti, dengan mengklik tombol +."
 
-#: data/resources/join-room-dialog.ui:19
+#: data/ui/join-room-dialog.ui:19
 msgid "Join Chat Room"
 msgstr "Bergabung Ke Ruang Obrolan"
 
-#: data/resources/join-room-dialog.ui:36
+#: data/ui/join-room-dialog.ui:36
 msgid "_Join"
 msgstr "_Gabung"
 
-#: data/resources/join-room-dialog.ui:57
+#: data/ui/join-room-dialog.ui:57
 msgid "C_onnection"
 msgstr "K_oneksi"
 
-#: data/resources/join-room-dialog.ui:94
+#: data/ui/join-room-dialog.ui:94
 msgid "_Add Network"
 msgstr "T_ambah Jaringan"
 
-#: data/resources/join-room-dialog.ui:120
+#: data/ui/join-room-dialog.ui:120
 msgid "Add Network"
 msgstr "Tambah Jaringan"
 
-#: data/resources/join-room-dialog.ui:181
+#: data/ui/join-room-dialog.ui:181
 msgid "_Custom Network"
 msgstr "Jaringan _Ubahan"
 
-#: data/resources/join-room-dialog.ui:198
+#: data/ui/join-room-dialog.ui:198
 msgid "Custom Network"
 msgstr "Jaringan Ubahan"
 
-#: data/resources/join-room-dialog.ui:208
+#: data/ui/join-room-dialog.ui:208
 msgid "_Add"
 msgstr "T_ambah"
 
-#: data/resources/main-window.ui:28
+#: data/ui/main-window.ui:28
 msgid "Keyboard Shortcuts"
 msgstr "Pintasan Papan Tik"
 
-#: data/resources/main-window.ui:32
+#: data/ui/main-window.ui:32
 msgid "Help"
 msgstr "Bantuan"
 
-#: data/resources/main-window.ui:36
+#: data/ui/main-window.ui:36
 msgid "About"
 msgstr "Tentang"
 
-#: data/resources/main-window.ui:40 src/application.js:92
+#: data/ui/main-window.ui:40 src/application.js:87
 msgid "Quit"
 msgstr "Keluar"
 
-#: data/resources/main-window.ui:74
+#: data/ui/main-window.ui:74
 msgid "Add Rooms and Networks"
 msgstr "Tambah Ruang dan Jaringan"
 
-#: data/resources/main-window.ui:79
+#: data/ui/main-window.ui:79
 msgid "Add rooms and networks"
 msgstr "Tambah ruang dan jaringan"
 
-#: data/resources/main-window.ui:90
+#: data/ui/main-window.ui:90
 msgid "Main Menu"
 msgstr "Menu Utama"
 
-#: data/resources/main-window.ui:210
+#: data/ui/main-window.ui:95
+msgid "Search"
+msgstr "Cari"
+
+#: data/ui/main-window.ui:109
+msgid "Search Conversations…"
+msgstr "Cari Percakapan…"
+
+#: data/ui/main-window.ui:237
 msgid "Show Connected Users"
 msgstr "Tampilkan Pengguna yang Tersambung"
 
-#: data/resources/main-window.ui:224
+#: data/ui/main-window.ui:251
 msgid "Go online to chat and receive messages."
 msgstr "Pergi daring untuk mengobrol dan menerima pesan."
 
-#: data/resources/main-window.ui:230
+#: data/ui/main-window.ui:257
 msgid "Importing old conversations — Will be back after conversion"
 msgstr "Mengimpor percakapan lama — Akan kembali setelah konversi"
 
-#: data/resources/nick-popover.ui:24
+#: data/ui/nick-popover.ui:24
 msgid "Change nickname:"
 msgstr "Ubah nama panggilan:"
 
-#: data/resources/nick-popover.ui:34
+#: data/ui/nick-popover.ui:34
 msgid "_Change"
 msgstr "U_bah"
 
-#: data/resources/room-list-header.ui:150
+#: data/ui/room-list-header.ui:150
 msgid "Connect"
 msgstr "Sambung"
 
-#: data/resources/room-list-header.ui:155
+#: data/ui/room-list-header.ui:155
 msgid "Reconnect"
 msgstr "Sambungkan kembali"
 
-#: data/resources/room-list-header.ui:160
+#: data/ui/room-list-header.ui:160
 msgid "Disconnect"
 msgstr "Putuskan"
 
-#: data/resources/room-list-header.ui:165
+#: data/ui/room-list-header.ui:165
 msgid "Remove"
 msgstr "Buang"
 
-#: data/resources/room-list-header.ui:170
+#: data/ui/room-list-header.ui:170
 msgid "Properties"
 msgstr "Properti"
 
-#: data/resources/server-room-list.ui:50
+#: data/ui/server-room-list.ui:49
 msgid "Enter room name to add"
 msgstr "Masukkan nama ruang yang akan ditambahkan"
 
-#: data/resources/user-details.ui:33
+#: data/ui/shortcuts-dialog.ui:13
+msgctxt "shortcut window"
+msgid "General"
+msgstr "Umum"
+
+#: data/ui/shortcuts-dialog.ui:16
+msgctxt "shortcut window"
+msgid "Join Room"
+msgstr "Gabung ke Ruang"
+
+#: data/ui/shortcuts-dialog.ui:22
+msgctxt "shortcut window"
+msgid "Leave Room"
+msgstr "Tinggalkan Ruang"
+
+#: data/ui/shortcuts-dialog.ui:28
+msgctxt "shortcut window"
+msgid "Show Userlist"
+msgstr "Tampilkan Daftar Pengguna"
+
+#: data/ui/shortcuts-dialog.ui:34
+msgctxt "shortcut window"
+msgid "Toggle Search"
+msgstr "Jungkitkan Pencarian"
+
+#: data/ui/shortcuts-dialog.ui:40
+msgctxt "shortcut window"
+msgid "Show Emoji Picker"
+msgstr "Tampilkan Pemilih Emoji"
+
+#: data/ui/shortcuts-dialog.ui:46
+msgctxt "shortcut window"
+msgid "Show Help"
+msgstr "Tampilkan Bantuan"
+
+#: data/ui/shortcuts-dialog.ui:52
+msgctxt "shortcut window"
+msgid "Open Menu"
+msgstr "Buka Menu"
+
+#: data/ui/shortcuts-dialog.ui:58
+msgctxt "shortcut window"
+msgid "Quit"
+msgstr "Keluar"
+
+#: data/ui/shortcuts-dialog.ui:64
+msgctxt "shortcut window"
+msgid "Keyboard Shortcuts"
+msgstr "Pintasan Papan Tik"
+
+#: data/ui/shortcuts-dialog.ui:72
+msgctxt "shortcut window"
+msgid "Navigation"
+msgstr "Navigasi"
+
+#: data/ui/shortcuts-dialog.ui:75
+msgctxt "shortcut window"
+msgid "Next Room"
+msgstr "Ruang Selanjutnya"
+
+#: data/ui/shortcuts-dialog.ui:81
+msgctxt "shortcut window"
+msgid "Previous Room"
+msgstr "Ruang Sebelumnya"
+
+#: data/ui/shortcuts-dialog.ui:87
+msgctxt "shortcut window"
+msgid "Next Room with Unread Messages"
+msgstr "Ruang Selanjutnya dengan Pesan Belum Dibaca"
+
+#: data/ui/shortcuts-dialog.ui:93
+msgctxt "shortcut window"
+msgid "Previous Room with Unread Messages"
+msgstr "Ruang Sebelumnya dengan Pesan Belum Dibaca"
+
+#: data/ui/shortcuts-dialog.ui:99
+msgctxt "shortcut window"
+msgid "First Room"
+msgstr "Ruang Pertama"
+
+#: data/ui/shortcuts-dialog.ui:105
+msgctxt "shortcut window"
+msgid "Last Room"
+msgstr "Ruang Terakhir"
+
+#: data/ui/shortcuts-dialog.ui:111
+msgctxt "shortcut window"
+msgid "First – Ninth Room"
+msgstr "Ruang Pertama – Ke Sembilan"
+
+#: data/ui/user-details.ui:33
 msgid "Loading details"
 msgstr "Memuat rincian"
 
-#: data/resources/user-details.ui:62
+#: data/ui/user-details.ui:62
 msgid "Last Activity:"
 msgstr "Aktivitas Terakhir:"
 
-#: data/resources/user-details.ui:153
+#: data/ui/user-details.ui:153
 msgid "Will notify if user appears online."
 msgstr "Akan memberitahukan jika pengguna muncul secara daring."
 
-#: data/resources/user-details.ui:175
+#: data/ui/user-details.ui:175
 msgid "Start Conversation"
 msgstr "Mulai Percakapan"
 
-#: src/application.js:78
+#: data/ui/user-list.ui:36
+msgid "No Results"
+msgstr "Tidak Ada Hasil"
+
+#: src/application.js:73
 msgid "Start Telepathy client"
 msgstr "Mulai klien Telepathy"
 
-#: src/application.js:83
+#: src/application.js:78
 msgid "Start in debug mode"
 msgstr "Mulai dalam mode awakutu"
 
-#: src/application.js:86
+#: src/application.js:81
 msgid "Allow running alongside another instance"
 msgstr "Izinkan berjalan di samping instance lain"
 
-#: src/application.js:89
+#: src/application.js:84
 msgid "Print version and exit"
 msgstr "Cetak versi dan keluar"
 
-#: src/application.js:532 src/utils.js:274
+#: src/application.js:531 src/utils.js:280
 msgid "Failed to open link"
 msgstr "Gagal membuka taut"
 
-#: src/application.js:799
+#: src/application.js:798
 #, javascript-format
 msgid "%s removed."
 msgstr "%s dihapus."
 
-#: src/application.js:800
+#: src/application.js:799
 msgid "Undo"
 msgstr "Tak Jadi"
 
-#: src/application.js:885
+#: src/application.js:884
 msgid "translator-credits"
 msgstr ""
 "Andika Triwidada <andika@gmail.com>, 2014, 2016, 2018\n"
 "Sendy Aditya Suryana <sendzation@gmail.com>, 2015\n"
-"Kukuh Syafaat <kukuhsyafaat@gnome.org>, 2017-2021, 2023-2024"
+"Kukuh Syafaat <kukuhsyafaat@gnome.org>, 2017-2021, 2023-2024\n"
+"Herpiko Dwi Aguno <herpiko@gmail.com>, 2026"
 
-#: src/chatView.js:199
+#: src/chatView.js:195
 msgid "New Messages"
 msgstr "Pesan Baru"
 
-#: src/chatView.js:795
+#: src/chatView.js:811
 msgid "Open Link"
 msgstr "Buka Tautan"
 
-#: src/chatView.js:797
+#: src/chatView.js:813
 msgid "Copy Link Address"
 msgstr "Salin Alamat Tautan"
 
-#: src/chatView.js:996
+#: src/chatView.js:1012
 #, javascript-format
 msgid "%s is now known as %s"
 msgstr "%s kini dikenal sebagai %s"
 
-#: src/chatView.js:1001
+#: src/chatView.js:1017
 #, javascript-format
 msgid "%s has disconnected"
 msgstr "%s telah terputus"
 
-#: src/chatView.js:1010
+#: src/chatView.js:1026
 #, javascript-format
 msgid "%s has been kicked by %s"
 msgstr "%s telah ditendang oleh %s"
 
-#: src/chatView.js:1011
+#: src/chatView.js:1027
 #, javascript-format
 msgid "%s has been kicked"
 msgstr "%s telah ditendang"
 
-#: src/chatView.js:1018
+#: src/chatView.js:1034
 #, javascript-format
 msgid "%s has been banned by %s"
 msgstr "%s telah dicekal oleh %s"
 
-#: src/chatView.js:1019
+#: src/chatView.js:1035
 #, javascript-format
 msgid "%s has been banned"
 msgstr "%s telah dicekal"
 
-#: src/chatView.js:1024
+#: src/chatView.js:1040
 #, javascript-format
 msgid "%s joined"
 msgstr "%s bergabung"
 
-#: src/chatView.js:1029
+#: src/chatView.js:1045
 #, javascript-format
 msgid "%s left"
 msgstr "%s pergi"
 
-#: src/chatView.js:1126
+#: src/chatView.js:1142
 #, javascript-format
 msgid "%d user joined"
 msgid_plural "%d users joined"
 msgstr[0] "%d pengguna bergabung"
 msgstr[1] "%d pengguna bergabung"
 
-#: src/chatView.js:1133
+#: src/chatView.js:1149
 #, javascript-format
 msgid "%d user left"
 msgid_plural "%d users left"
 msgstr[0] "%d pengguna pergi"
 msgstr[1] "%d pengguna pergi"
 
-#. today
-#. Translators: Time in 24h format
-#: src/chatView.js:1205
-msgid "%H∶%M"
-msgstr "%H∶%M"
-
-#. yesterday
-#. Translators: this is the word "Yesterday" followed by a
-#. time string in 24h format. i.e. "Yesterday, 14:30"
-#: src/chatView.js:1210
-#, no-c-format
-msgid "Yesterday, %H∶%M"
-msgstr "Kemarin, %H∶%M"
-
-#. this week
-#. Translators: this is the week day name followed by a time
-#. string in 24h format. i.e. "Monday, 14:30"
-#: src/chatView.js:1215
-#, no-c-format
-msgid "%A, %H∶%M"
-msgstr "%A, %H∶%M"
-
-#. this year
-#. Translators: this is the month name and day number
-#. followed by a time string in 24h format.
-#. i.e. "May 25, 14:30"
-#: src/chatView.js:1221
-#, no-c-format
-msgid "%B %d, %H∶%M"
-msgstr "%d %B, %H∶%M"
-
-#. before this year
-#. Translators: this is the month name, day number, year
-#. number followed by a time string in 24h format.
-#. i.e. "May 25 2012, 14:30"
-#: src/chatView.js:1227
-#, no-c-format
-msgid "%B %d %Y, %H∶%M"
-msgstr "%d %B %Y, %H∶%M"
-
-#. eslint-disable-next-line no-lonely-if
-#. today
-#. Translators: Time in 12h format
-#: src/chatView.js:1233
-msgid "%l∶%M %p"
-msgstr "%H∶%M"
-
-#. yesterday
-#. Translators: this is the word "Yesterday" followed by a
-#. time string in 12h format. i.e. "Yesterday, 2:30 pm"
-#: src/chatView.js:1238
-#, no-c-format
-msgid "Yesterday, %l∶%M %p"
-msgstr "Kemarin, %l∶%M %p"
-
-#. this week
-#. Translators: this is the week day name followed by a time
-#. string in 12h format. i.e. "Monday, 2:30 pm"
-#: src/chatView.js:1243
-#, no-c-format
-msgid "%A, %l∶%M %p"
-msgstr "%A, %l∶%M %p"
-
-#. this year
-#. Translators: this is the month name and day number
-#. followed by a time string in 12h format.
-#. i.e. "May 25, 2:30 pm"
-#: src/chatView.js:1249
-#, no-c-format
-msgid "%B %d, %l∶%M %p"
-msgstr "%d %B, %l∶%M %p"
-
-#. before this year
-#. Translators: this is the month name, day number, year
-#. number followed by a time string in 12h format.
-#. i.e. "May 25 2012, 2:30 pm"
-#: src/chatView.js:1255
-#, no-c-format
-msgid "%B %d %Y, %l∶%M %p"
-msgstr "%d %B %Y, %l∶%M %p"
-
-#: src/connections.js:68
+#: src/connections.js:65
 msgid "Already added"
 msgstr "Telah ditambahkan"
 
-#: src/connections.js:126
+#: src/connections.js:123
 msgid "No results."
 msgstr "Tidak ada hasil."
 
-#: src/connections.js:524
+#: src/connections.js:518
 #, javascript-format
 msgid "“%s” Properties"
 msgstr "Properti \"%s\""
 
-#: src/connections.js:555
+#: src/connections.js:549
 msgid ""
 "Polari disconnected due to a network error. Please check if the address "
 "field is correct."
@@ -626,47 +565,47 @@ msgstr ""
 "Polari terputus karena galat jaringan. Harap periksa kembali alamat yang "
 "benar."
 
-#: src/entryArea.js:384
+#: src/entryArea.js:380
 #, javascript-format
 msgid "Paste %s line of text to public paste service?"
 msgid_plural "Paste %s lines of text to public paste service?"
 msgstr[0] "Tempel %s baris teks ke layanan tempel publik?"
 msgstr[1] "Tempel %s baris teks ke layanan tempel publik?"
 
-#: src/entryArea.js:389
+#: src/entryArea.js:385
 #, javascript-format
 msgid "Uploading %s line of text to public paste service…"
 msgid_plural "Uploading %s lines of text to public paste service…"
 msgstr[0] "Sedang mengunggah %s baris teks ke layanan tempel publik…"
 msgstr[1] "Sedang mengunggah %s baris teks ke layanan tempel publik…"
 
-#: src/entryArea.js:396
+#: src/entryArea.js:392
 msgid "Upload image to public paste service?"
 msgstr "Unggah citra ke layanan tempel publik?"
 
-#: src/entryArea.js:397
+#: src/entryArea.js:393
 msgid "Uploading image to public paste service…"
 msgstr "Sedang mengunggah citra ke layanan tempel publik…"
 
 #. Translators: %s is a filename
-#: src/entryArea.js:414
+#: src/entryArea.js:410
 #, javascript-format
 msgid "Upload “%s” to public paste service?"
 msgstr "Unggah \"%s\" ke layanan tempel publik?"
 
 #. Translators: %s is a filename
-#: src/entryArea.js:416
+#: src/entryArea.js:412
 #, javascript-format
 msgid "Uploading “%s” to public paste service…"
 msgstr "Sedang mengunggah \"%s\" ke layanan tempel publik…"
 
 #. translators: %s is a nick, #%s a channel
-#: src/entryArea.js:425
+#: src/entryArea.js:421
 #, javascript-format
 msgid "%s in #%s"
 msgstr "%s dalam #%s"
 
-#: src/entryArea.js:427
+#: src/entryArea.js:423
 #, javascript-format
 msgid "Paste from %s"
 msgstr "Tempel dari %s"
@@ -692,184 +631,191 @@ msgstr "Sela_njutnya"
 #. OP: N_("/OP <nick> — gives channel operator status to <nick>"),
 #.
 #.
-#: src/ircParser.js:37
+#: src/ircParser.js:34
 msgid ""
-"/CLOSE [<channel>] [<reason>] — closes <channel>, by default the current one"
+"/CLOSE [<channel>] [<reason>] — closes <channel>, by default the current "
+"one"
 msgstr ""
-"/CLOSE [<kanal>] [<alasan>] — menutup <kanal>, secara bawaan adalah yang "
-"saat ini"
+"/CLOSE [<channel>] [<reason>] — menutup <channel>, secara bawaan adalah "
+"yang saat ini"
 
-#: src/ircParser.js:38
+#: src/ircParser.js:35
 msgid ""
 "/HELP [<command>] — displays help for <command>, or a list of available "
 "commands"
 msgstr ""
-"/HELP [<perintah>] — menampilkan bantuan untuk <perintah>, atau daftar "
+"/HELP [<command>] — menampilkan bantuan untuk <command>, atau daftar "
 "perintah yang tersedia"
 
-#: src/ircParser.js:39
+#: src/ircParser.js:36
 msgid ""
-"/INVITE <nick> [<channel>] — invites <nick> to <channel>, or the current one"
+"/INVITE <nick> [<channel>] — invites <nick> to <channel>, or the current "
+"one"
 msgstr ""
-"/INVITE <panggilan> [<kanal>] — mengundang <panggilan> ke <kanal>, atau yang "
+"/INVITE <nick> [<channel>] — mengundang <nick> ke <channel>, atau yang "
 "saat ini"
 
-#: src/ircParser.js:40
+#: src/ircParser.js:37
 msgid "/JOIN <channel> — joins <channel>"
-msgstr "/JOIN <kanal> — bergabung ke <kanal>"
+msgstr "/JOIN <channel> — bergabung ke <channel>"
+
+#: src/ircParser.js:38
+msgid "/KICK <nick> — kicks <nick> from current channel"
+msgstr "/KICK <nick> — mengeluarkan <nick> dari kanal saat ini"
+
+#: src/ircParser.js:39
+msgid "/ME <action> — sends <action> to the current channel"
+msgstr "/ME <action> — mengirim <action> ke kanal saat ini"
+
+#: src/ircParser.js:40
+msgid "/MSG <nick> [<message>] — sends a private message to <nick>"
+msgstr "/MSG <nick> [<message>] — mengirim pesan pribadi ke <nick>"
 
 #: src/ircParser.js:41
-msgid "/KICK <nick> — kicks <nick> from current channel"
-msgstr "/KICK <panggilan> — menendang <panggilan> dari kanal saat ini"
-
-#: src/ircParser.js:42
-msgid "/ME <action> — sends <action> to the current channel"
-msgstr "/ME <aksi> — mengirim <aksi> ke kanal saat ini"
-
-#: src/ircParser.js:43
-msgid "/MSG <nick> [<message>] — sends a private message to <nick>"
-msgstr "/MSG <panggilan> [<pesan>] — mengirim pesan pribadi ke <panggilan>"
-
-#: src/ircParser.js:44
 msgid "/NAMES — lists users on the current channel"
 msgstr "/NAMES — menampilkan daftar pengguna pada kanal saat ini"
 
-#: src/ircParser.js:45
+#: src/ircParser.js:42
 msgid "/NICK <nickname> — sets your nick to <nickname>"
-msgstr "/NICK <namapanggilan> — menata nama Anda menjadi <namapanggilan>"
+msgstr "/NICK <nickname> — mengatur nama Anda menjadi <nickname>"
 
-#: src/ircParser.js:46
+#: src/ircParser.js:43
 msgid ""
 "/PART [<channel>] [<reason>] — leaves <channel>, by default the current one"
 msgstr ""
-"/PART [<kanal>] [<alasan>] — meninggalkan <kanal>, secara bawaan adalah yang "
-"saat ini"
+"/PART [<channel>] [<reason>] — meninggalkan <channel>, secara bawaan "
+"adalah yang saat ini"
+
+#: src/ircParser.js:44
+msgid "/QUERY <nick> — opens a private conversation with <nick>"
+msgstr "/QUERY <nick> — membuka suatu percakapan pribadi dengan <nick>"
+
+#: src/ircParser.js:45
+msgid "/QUIT [<reason>] — disconnects from the current server"
+msgstr "/QUIT [<reason>] — memutus dari peladen saat ini"
+
+#: src/ircParser.js:46
+msgid "/SAY <text> — sends <text> to the current room/contact"
+msgstr "/SAY <text> — mengirim <text> ke ruang/kontak saat ini"
 
 #: src/ircParser.js:47
-msgid "/QUERY <nick> — opens a private conversation with <nick>"
-msgstr ""
-"/QUERY <panggilan> — membuka suatu percakapan pribadi dengan <panggilan>"
-
-#: src/ircParser.js:48
-msgid "/QUIT [<reason>] — disconnects from the current server"
-msgstr "/QUIT [<alasan>] — memutus dari peladen saat ini"
-
-#: src/ircParser.js:49
-msgid "/SAY <text> — sends <text> to the current room/contact"
-msgstr "/SAY <teks> — mengirim <teks> ke ruang/kontak saat ini"
-
-#: src/ircParser.js:50
 msgid "/TOPIC <topic> — sets the topic to <topic>, or shows the current one"
 msgstr ""
-"/TOPIC <topik> — menata topik menjadi <topik>, atau menampilkan yang saat ini"
+"/TOPIC <topic> — menata topik menjadi <topic>, atau menampilkan yang saat "
+"ini"
+
+#: src/ircParser.js:48
+msgid "/WHOIS <nick> — requests information on <nick>"
+msgstr "/WHOIS <nick> — meminta informasi tentang <nick>"
 
 #: src/ircParser.js:51
-msgid "/WHOIS <nick> — requests information on <nick>"
-msgstr "/WHOIS <namapanggilan> — meminta informasi tentang <namapanggilan>"
-
-#: src/ircParser.js:54
 msgid "Unknown command — try /HELP for a list of available commands"
 msgstr ""
 "Perintah tak dikenal — cobalah /HELP untuk daftar perintah yang tersedia"
 
-#: src/ircParser.js:107
+#: src/ircParser.js:104
 msgid "Known commands:"
 msgstr "Perintah yang dikenal:"
 
-#: src/ircParser.js:278
+#: src/ircParser.js:275
 msgid "No topic set"
 msgstr "Topik tak ditata"
 
-#: src/ircParser.js:315
+#: src/ircParser.js:312
 #, javascript-format
 msgid "User: %s - Last activity: %s"
 msgstr "Pengguna: %s - Aktivitas terakhir: %s"
 
-#: src/ircParser.js:368
+#: src/ircParser.js:365
 #, javascript-format
 msgid "Usage: %s"
 msgstr "Cara pakai: %s"
 
-#: src/mainWindow.js:285
+#: src/mainWindow.js:88
+#, javascript-format
+msgid "Search for “%s”"
+msgstr "Cari “%s”"
+
+#: src/mainWindow.js:314
 #, javascript-format
 msgid "%d user"
 msgid_plural "%d users"
 msgstr[0] "%d pengguna"
 msgstr[1] "%d pengguna"
 
-#: src/roomList.js:267
+#: src/roomList.js:289
 msgid "Leave chatroom"
 msgstr "Tinggalkan ruangan"
 
-#: src/roomList.js:267
+#: src/roomList.js:289
 msgid "End conversation"
 msgstr "Akhiri percakapan"
 
-#: src/roomList.js:289
+#: src/roomList.js:311
 msgid "Unmute"
 msgstr "Usai senyap"
 
-#: src/roomList.js:293
+#: src/roomList.js:315
 msgid "Mute"
 msgstr "Senyap"
 
-#: src/roomList.js:458
+#: src/roomList.js:480
 #, javascript-format
 msgid "Network %s has an error"
 msgstr "Jaringan %s punya kesalahan"
 
 #. Translators: This is an account name followed by a
 #. server address, e.g. "Libera (irc.libera.chat)"
-#: src/roomList.js:515
+#: src/roomList.js:538
 #, javascript-format
 msgid "%s (%s)"
 msgstr "%s (%s)"
 
-#: src/roomList.js:523
+#: src/roomList.js:546
 msgid "Connection Problem"
 msgstr "Masalah Koneksi"
 
-#: src/roomList.js:540
+#: src/roomList.js:563
 msgid "Connected"
 msgstr "Tersambung"
 
-#: src/roomList.js:542
+#: src/roomList.js:565
 msgid "Connecting…"
 msgstr "Menyambung…"
 
-#: src/roomList.js:544 src/userList.js:391
+#: src/roomList.js:567 src/userList.js:394
 msgid "Offline"
 msgstr "Luring"
 
-#: src/roomList.js:546
+#: src/roomList.js:569
 msgid "Unknown"
 msgstr "Tak dikenal"
 
-#: src/roomList.js:565
+#: src/roomList.js:588
 #, javascript-format
 msgid "Could not connect to %s in a safe way."
 msgstr "Tidak bisa menyambung ke %s dengan cara aman."
 
-#: src/roomList.js:568
+#: src/roomList.js:591
 #, javascript-format
 msgid "%s requires a password."
 msgstr "%s memerlukan sandi."
 
-#: src/roomList.js:574
+#: src/roomList.js:597
 #, javascript-format
 msgid "Could not connect to %s. The server is busy."
 msgstr "Tidak bisa menyambung ke %s. Server sibuk."
 
-#: src/roomList.js:577
+#: src/roomList.js:600
 #, javascript-format
 msgid "Could not connect to %s."
 msgstr "Tidak bisa menyambung ke %s."
 
-#: src/roomStack.js:180
+#: src/roomStack.js:179
 msgid "Should the password be saved?"
 msgstr "Apakah kata sandi mesti disimpan?"
 
-#: src/roomStack.js:182 src/telepathyClient.js:692
+#: src/roomStack.js:181 src/telepathyClient.js:707
 #, javascript-format
 msgid ""
 "Identification will happen automatically the next time you connect to %s"
@@ -877,77 +823,73 @@ msgstr ""
 "Identifikasi akan terjadi secara otomatis saat berikutnya Anda menyambung ke "
 "%s"
 
-#: src/roomStack.js:190
+#: src/roomStack.js:189
 msgid "_Save Password"
 msgstr "_Simpan Sandi"
 
-#: src/roomStack.js:219
+#: src/roomStack.js:218
 msgid "Failed to join the room"
 msgstr "Gagal bergabung dengan ruangan"
 
-#: src/roomStack.js:223
+#: src/roomStack.js:222
 msgid "_Retry"
 msgstr "_Ulangi"
 
-#: src/roomStack.js:246
+#: src/roomStack.js:245
 msgid "The room is full."
 msgstr "Ruangan penuh."
 
-#: src/roomStack.js:249
+#: src/roomStack.js:248
 msgid "You have been banned from the room."
 msgstr "Anda telah dicegah dari ruangan."
 
-#: src/roomStack.js:252
+#: src/roomStack.js:251
 msgid "The room is invite-only."
 msgstr "Ruangan ini hanya untuk undangan."
 
-#: src/roomStack.js:255
+#: src/roomStack.js:254
 msgid "You have been kicked from the room."
 msgstr "Anda telah ditendang dari ruangan."
 
-#: src/roomStack.js:258
+#: src/roomStack.js:257
 msgid "It is not possible to join the room now, but you can retry later."
 msgstr ""
 "Tidak mungkin bergabung dengan ruangan sekarang, tetapi Anda bisa mencoba "
 "lagi nanti."
 
-#: src/roomStack.js:280
+#: src/roomStack.js:279
 msgid "Join a room using the + button."
 msgstr "Bergabung ke suatu ruang memakai tombol +."
 
-#: src/telepathyClient.js:495
+#: src/telepathyClient.js:510
 msgid "Good Bye"
 msgstr "Selamat Tinggal"
 
 #. Translators: Those are a botname and an accountName, e.g.
 #. "Save NickServ password for Libera"
-#: src/telepathyClient.js:690
+#: src/telepathyClient.js:705
 #, javascript-format
 msgid "Save %s password for %s?"
 msgstr "Simpan sandi %s untuk %s?"
 
-#: src/telepathyClient.js:695
+#: src/telepathyClient.js:710
 msgid "Save"
 msgstr "Simpan"
 
 #. Translators: This is the title of the notification announcing a newly
 #. received message, in the form "user-nickname in room-display-name"
-#: src/telepathyClient.js:759
+#: src/telepathyClient.js:778
 #, javascript-format
 msgid "%s in %s"
 msgstr "%s dalam %s"
 
-#: src/userList.js:387
+#: src/userList.js:390
 msgid "Available in another room."
 msgstr "Tersedia di ruang lain."
 
-#: src/userList.js:389
+#: src/userList.js:392
 msgid "Online"
 msgstr "Daring"
-
-#: src/userList.js:557
-msgid "No Results"
-msgstr "Tidak Ada Hasil"
 
 #: src/userTracker.js:376
 msgid "User is online"
@@ -958,65 +900,146 @@ msgstr "Pengguna daring"
 msgid "User %s is now online."
 msgstr "Pengguna %s sekarang daring."
 
-#: src/utils.js:136
+#: src/utils.js:140
 #, javascript-format
 msgid "Polari server password for %s"
 msgstr "Sandi server Polari untuk %s"
 
-#: src/utils.js:146
+#: src/utils.js:150
 #, javascript-format
 msgid "Polari NickServ password for %s"
 msgstr "Sandi NickServ Polari untuk %s"
 
-#: src/utils.js:413
+#: src/utils.js:419
 msgid "Now"
 msgstr "Sekarang"
 
-#: src/utils.js:416
+#: src/utils.js:422
 msgid "Unavailable"
 msgstr "Tak tersedia"
 
-#: src/utils.js:420
+#: src/utils.js:426
 #, javascript-format
 msgid "%d second ago"
 msgid_plural "%d seconds ago"
 msgstr[0] "%d detik yang lalu"
 msgstr[1] "%d detik yang lalu"
 
-#: src/utils.js:427
+#: src/utils.js:433
 #, javascript-format
 msgid "%d minute ago"
 msgid_plural "%d minutes ago"
 msgstr[0] "%d menit yang lalu"
 msgstr[1] "%d menit yang lalu"
 
-#: src/utils.js:434
+#: src/utils.js:440
 #, javascript-format
 msgid "%d hour ago"
 msgid_plural "%d hours ago"
 msgstr[0] "%d jam yang lalu"
 msgstr[1] "%d jam yang lalu"
 
-#: src/utils.js:441
+#: src/utils.js:447
 #, javascript-format
 msgid "%d day ago"
 msgid_plural "%d days ago"
 msgstr[0] "%d hari yang lalu"
 msgstr[1] "%d hari yang lalu"
 
-#: src/utils.js:448
+#: src/utils.js:454
 #, javascript-format
 msgid "%d week ago"
 msgid_plural "%d weeks ago"
 msgstr[0] "%d minggu yang lalu"
 msgstr[1] "%d minggu yang lalu"
 
-#: src/utils.js:454
+#: src/utils.js:460
 #, javascript-format
 msgid "%d month ago"
 msgid_plural "%d months ago"
 msgstr[0] "%d bulan yang lalu"
 msgstr[1] "%d bulan yang lalu"
+
+#. today
+#. Translators: Time in 24h format
+#: src/utils.js:492
+msgid "%H∶%M"
+msgstr "%H∶%M"
+
+#. yesterday
+#. Translators: this is the word "Yesterday" followed by a
+#. time string in 24h format. i.e. "Yesterday, 14:30"
+#: src/utils.js:497
+#, no-c-format
+msgid "Yesterday, %H∶%M"
+msgstr "Kemarin, %H∶%M"
+
+#. this week
+#. Translators: this is the week day name followed by a time
+#. string in 24h format. i.e. "Monday, 14:30"
+#: src/utils.js:502
+#, no-c-format
+msgid "%A, %H∶%M"
+msgstr "%A, %H∶%M"
+
+#. this year
+#. Translators: this is the month name and day number
+#. followed by a time string in 24h format.
+#. i.e. "May 25, 14:30"
+#: src/utils.js:508
+#, no-c-format
+msgid "%B %d, %H∶%M"
+msgstr "%d %B, %H∶%M"
+
+#. before this year
+#. Translators: this is the month name, day number, year
+#. number followed by a time string in 24h format.
+#. i.e. "May 25 2012, 14:30"
+#: src/utils.js:514
+#, no-c-format
+msgid "%B %d %Y, %H∶%M"
+msgstr "%d %B %Y, %H∶%M"
+
+#. eslint-disable-next-line no-lonely-if
+#. today
+#. Translators: Time in 12h format
+#: src/utils.js:520
+msgid "%l∶%M %p"
+msgstr "%H∶%M"
+
+#. yesterday
+#. Translators: this is the word "Yesterday" followed by a
+#. time string in 12h format. i.e. "Yesterday, 2:30 pm"
+#: src/utils.js:525
+#, no-c-format
+msgid "Yesterday, %l∶%M %p"
+msgstr "Kemarin, %l∶%M %p"
+
+#. this week
+#. Translators: this is the week day name followed by a time
+#. string in 12h format. i.e. "Monday, 2:30 pm"
+#: src/utils.js:530
+#, no-c-format
+msgid "%A, %l∶%M %p"
+msgstr "%A, %l∶%M %p"
+
+#. this year
+#. Translators: this is the month name and day number
+#. followed by a time string in 12h format.
+#. i.e. "May 25, 2:30 pm"
+#: src/utils.js:536
+#, no-c-format
+msgid "%B %d, %l∶%M %p"
+msgstr "%d %B, %l∶%M %p"
+
+#. before this year
+#. Translators: this is the month name, day number, year
+#. number followed by a time string in 12h format.
+#. i.e. "May 25 2012, 2:30 pm"
+#: src/utils.js:542
+#, no-c-format
+msgid "%B %d %Y, %l∶%M %p"
+msgstr "%d %B %Y, %l∶%M %p"
 
 #~ msgid "Window size (width and height)."
 #~ msgstr "Ukuran jendela (lebar dan tinggi)."
