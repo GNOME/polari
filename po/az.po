@@ -1,0 +1,977 @@
+# Azerbaijani translation for polari.
+# Copyright (C) 2026 polari's COPYRIGHT HOLDER
+# This file is distributed under the same license as the polari package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# Ramal Rahimov <jhonaluman@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: polari main\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/polari/issues\n"
+"POT-Creation-Date: 2026-05-31 15:27+0000\n"
+"PO-Revision-Date: 2026-12-26 05:20+0300\n"
+"Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
+"Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
+"Language: az\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: data/metainfo/org.gnome.Polari.metainfo.xml.in:12 data/org.gnome.Polari.desktop.in:2 data/ui/main-window.ui:45 src/roomStack.js:278
+msgid "Polari"
+msgstr "Polari"
+
+#: data/metainfo/org.gnome.Polari.metainfo.xml.in:13
+msgid "Talk to people on IRC"
+msgstr "IRC-də insanlarla söhbət edin"
+
+#. developer_name tag deprecated with Appstream 1.0
+#: data/metainfo/org.gnome.Polari.metainfo.xml.in:28 data/metainfo/org.gnome.Polari.metainfo.xml.in:30
+msgid "Florian Müllner"
+msgstr "Florian Müllner"
+
+#: data/metainfo/org.gnome.Polari.metainfo.xml.in:66
+msgid "A simple Internet Relay Chat (IRC) client that is designed to integrate seamlessly with GNOME; it features a simple and beautiful interface which allows you to focus on your conversations."
+msgstr "GNOME ilə tam inteqrasiya üçün hazırlanmış sadə Internet Relay Chat (IRC) müştərisi; söhbətlərə fokuslanmağa imkan verən sadə və gözəl interfeysi var."
+
+#: data/metainfo/org.gnome.Polari.metainfo.xml.in:71
+msgid "You can use Polari to publicly chat with people in a channel, and to have private one-to-one conversations. Notifications make sure that you never miss an important message."
+msgstr "Polari ilə kanallarda hamının qarşısında söhbət edə və təkbətək şəxsi yazışmalar apara bilərsiniz. Bildirişlər vacib mesajı heç vaxt qaçırmamağınızı təmin edir."
+
+#: data/org.gnome.Polari.desktop.in:3
+msgid "An Internet Relay Chat Client for GNOME"
+msgstr "GNOME üçün Internet Relay Chat müştərisi"
+
+#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
+#: data/org.gnome.Polari.desktop.in:14
+msgid "IRC;Internet;Relay;Chat;"
+msgstr "IRC;İnternet;Çat;Söhbət;Internet;Relay;Chat;"
+
+#: data/org.gnome.Polari.gschema.xml:13
+msgid "Saved channel list"
+msgstr "Saxlanılmış kanal siyahısı"
+
+#: data/org.gnome.Polari.gschema.xml:14
+msgid "List of channels to restore on startup"
+msgstr "Başlanğıcda bərpa ediləcək kanalların siyahısı"
+
+#: data/org.gnome.Polari.gschema.xml:18 data/ui/main-window.ui:22
+msgid "Run in Background"
+msgstr "Arxa fonda işlət"
+
+#: data/org.gnome.Polari.gschema.xml:19
+msgid "Keep running in background when closed."
+msgstr "Bağlandıqda arxa fonda işləməyə davam et."
+
+#: data/org.gnome.Polari.gschema.xml:23
+msgid "Window width"
+msgstr "Pəncərə eni"
+
+#: data/org.gnome.Polari.gschema.xml:27
+msgid "Window height"
+msgstr "Pəncərə hündürlüyü"
+
+#: data/org.gnome.Polari.gschema.xml:31
+msgid "Window maximized"
+msgstr "Pəncərə böyüdülüb"
+
+#: data/org.gnome.Polari.gschema.xml:32
+msgid "Window maximized state"
+msgstr "Pəncərənin böyüdülmə vəziyyəti"
+
+#: data/org.gnome.Polari.gschema.xml:36
+msgid "Last active channel"
+msgstr "Son aktiv kanal"
+
+#: data/org.gnome.Polari.gschema.xml:37
+msgid "Last active (selected) channel"
+msgstr "Son aktiv (seçilmiş) kanal"
+
+#: data/org.gnome.Polari.gschema.xml:44
+msgid "Identify botname"
+msgstr "Tanıtma botunun adı"
+
+#: data/org.gnome.Polari.gschema.xml:45
+msgid "Nickname of the bot to identify with"
+msgstr "Özünü tanıtmaq üçün botun ləqəbi"
+
+#: data/org.gnome.Polari.gschema.xml:49
+msgid "Identify command"
+msgstr "Tanıtma əmri"
+
+#: data/org.gnome.Polari.gschema.xml:50
+msgid "Command used to identify with bot"
+msgstr "Bota özünü tanıtmaq üçün istifadə edilən əmr"
+
+#: data/org.gnome.Polari.gschema.xml:54
+msgid "Identify username"
+msgstr "Tanıtma istifadəçi adı"
+
+#: data/org.gnome.Polari.gschema.xml:55
+msgid "Username to use in identify command"
+msgstr "Tanıtma əmrində istifadə ediləcək istifadəçi adı"
+
+#: data/org.gnome.Polari.gschema.xml:59
+msgid "Identify username supported"
+msgstr "Tanıtma istifadəçi adı dəstəklənir"
+
+#: data/org.gnome.Polari.gschema.xml:60
+msgid "Whether the identify command is known to support the username parameter"
+msgstr "Tanıtma əmrinin istifadəçi adı parametrini dəstəklədiyinin məlum olub-olmaması"
+
+#: data/org.gnome.Polari.gschema.xml:66
+msgid "List of muted usernames"
+msgstr "Səssiz edilmiş istifadəçi adlarının siyahısı"
+
+#: data/org.gnome.Polari.gschema.xml:67
+msgid "A list of usernames for whose private messages not to show notifications"
+msgstr "Şəxsi mesajları üçün bildiriş göstərilməyəcək istifadəçi adlarının siyahısı"
+
+#: data/ui/connection-details.ui:20
+msgid "_Server Address"
+msgstr "_Server ünvanı"
+
+#: data/ui/connection-details.ui:26
+msgid "Net_work Name"
+msgstr "_Şəbəkənin adı"
+
+#: data/ui/connection-details.ui:32
+msgid "Use secure c_onnection"
+msgstr "Təhlükəsiz _bağlantıdan istifadə et"
+
+#: data/ui/connection-details.ui:43
+msgid "_Nickname"
+msgstr "_Ləqəb"
+
+#: data/ui/connection-details.ui:49
+msgid "_Real Name"
+msgstr "_Əsl ad"
+
+#: data/ui/connection-properties.ui:22 data/ui/entry-area.ui:111 data/ui/join-room-dialog.ui:28 data/ui/join-room-dialog.ui:130 src/initialSetup.js:92
+msgid "_Cancel"
+msgstr "İ_mtina et"
+
+#: data/ui/connection-properties.ui:30
+msgid "_Apply"
+msgstr "_Tətbiq et"
+
+#: data/ui/entry-area.ui:44
+msgid "Change nickname"
+msgstr "Ləqəbi dəyiş"
+
+#: data/ui/entry-area.ui:120
+msgid "_Paste"
+msgstr "Y_apışdır"
+
+#: data/ui/initial-setup-window.ui:16
+msgid "Polari Setup"
+msgstr "Polari-nin tənzimlənməsi"
+
+#: data/ui/initial-setup-window.ui:43
+msgid "Not connected"
+msgstr "Qoşulmayıb"
+
+#: data/ui/initial-setup-window.ui:44
+msgid "Please connect to the internet to continue the setup."
+msgstr "Tənzimləməni davam etdirmək üçün internetə qoşulun."
+
+#: data/ui/initial-setup-window.ui:54 data/ui/initial-setup-window.ui:82
+msgid "Welcome to Polari"
+msgstr "Polari-yə xoş gəlmisiniz"
+
+#: data/ui/initial-setup-window.ui:55
+msgid "Polari is an easy way to chat using IRC. Select a network to get started."
+msgstr "Polari IRC ilə söhbət etməyin asan yoludur. Başlamaq üçün şəbəkə seçin."
+
+#: data/ui/initial-setup-window.ui:83
+msgid "Select rooms you want to connect to. You can add more networks and rooms later, by clicking the + button."
+msgstr "Qoşulmaq istədiyiniz otaqları seçin. Sonra + düyməsini klikləyərək başqa şəbəkə və otaqlar əlavə edə bilərsiniz."
+
+#: data/ui/join-room-dialog.ui:19
+msgid "Join Chat Room"
+msgstr "Çat otağına qoşul"
+
+#: data/ui/join-room-dialog.ui:36
+msgid "_Join"
+msgstr "_Qoşul"
+
+#: data/ui/join-room-dialog.ui:57
+msgid "C_onnection"
+msgstr "_Bağlantı"
+
+#: data/ui/join-room-dialog.ui:94
+msgid "_Add Network"
+msgstr "_Şəbəkə əlavə et"
+
+#: data/ui/join-room-dialog.ui:120
+msgid "Add Network"
+msgstr "Şəbəkə əlavə et"
+
+#: data/ui/join-room-dialog.ui:181
+msgid "_Custom Network"
+msgstr "_Fərdi şəbəkə"
+
+#: data/ui/join-room-dialog.ui:198
+msgid "Custom Network"
+msgstr "Fərdi şəbəkə"
+
+#: data/ui/join-room-dialog.ui:208
+msgid "_Add"
+msgstr "_Əlavə et"
+
+#: data/ui/main-window.ui:28
+msgid "Keyboard Shortcuts"
+msgstr "Klaviatura qısayolları"
+
+#: data/ui/main-window.ui:32
+msgid "Help"
+msgstr "Kömək"
+
+#: data/ui/main-window.ui:36
+msgid "About"
+msgstr "Haqqında"
+
+#: data/ui/main-window.ui:40 src/application.js:87
+msgid "Quit"
+msgstr "Çıx"
+
+#: data/ui/main-window.ui:74
+msgid "Add Rooms and Networks"
+msgstr "Otaq və şəbəkə əlavə edin"
+
+#: data/ui/main-window.ui:79
+msgid "Add rooms and networks"
+msgstr "Otaq və şəbəkə əlavə et"
+
+#: data/ui/main-window.ui:90
+msgid "Main Menu"
+msgstr "Əsas menyu"
+
+#: data/ui/main-window.ui:95
+msgid "Search"
+msgstr "Axtar"
+
+#: data/ui/main-window.ui:109
+msgid "Search Conversations…"
+msgstr "Söhbətləri axtar…"
+
+#: data/ui/main-window.ui:237
+msgid "Show Connected Users"
+msgstr "Qoşulmuş istifadəçiləri göstər"
+
+#: data/ui/main-window.ui:251
+msgid "Go online to chat and receive messages."
+msgstr "Söhbət etmək və mesaj almaq üçün onlayn olun."
+
+#: data/ui/main-window.ui:257
+msgid "Importing old conversations — Will be back after conversion"
+msgstr "Köhnə söhbətlər idxal edilir — Çevrilmədən sonra geri qayıdacaq"
+
+#: data/ui/nick-popover.ui:24
+msgid "Change nickname:"
+msgstr "Ləqəbi dəyiş:"
+
+#: data/ui/nick-popover.ui:34
+msgid "_Change"
+msgstr "_Dəyiş"
+
+#: data/ui/room-list-header.ui:150
+msgid "Connect"
+msgstr "Qoşul"
+
+#: data/ui/room-list-header.ui:155
+msgid "Reconnect"
+msgstr "Yenidən qoşul"
+
+#: data/ui/room-list-header.ui:160
+msgid "Disconnect"
+msgstr "Bağlantını kəs"
+
+#: data/ui/room-list-header.ui:165
+msgid "Remove"
+msgstr "Sil"
+
+#: data/ui/room-list-header.ui:170
+msgid "Properties"
+msgstr "Xüsusiyyətlər"
+
+#: data/ui/server-room-list.ui:49
+msgid "Enter room name to add"
+msgstr "Əlavə ediləcək otağın adını daxil edin"
+
+#: data/ui/shortcuts-dialog.ui:13
+msgctxt "shortcut window"
+msgid "General"
+msgstr "Ümumi"
+
+#: data/ui/shortcuts-dialog.ui:16
+msgctxt "shortcut window"
+msgid "Join Room"
+msgstr "Otağa qoşul"
+
+#: data/ui/shortcuts-dialog.ui:22
+msgctxt "shortcut window"
+msgid "Leave Room"
+msgstr "Otaqdan çıx"
+
+#: data/ui/shortcuts-dialog.ui:28
+msgctxt "shortcut window"
+msgid "Show Userlist"
+msgstr "İstifadəçi siyahısını göstər"
+
+#: data/ui/shortcuts-dialog.ui:34
+msgctxt "shortcut window"
+msgid "Toggle Search"
+msgstr "Axtarışı aç/bağla"
+
+#: data/ui/shortcuts-dialog.ui:40
+msgctxt "shortcut window"
+msgid "Show Emoji Picker"
+msgstr "Emoji seçicini göstər"
+
+#: data/ui/shortcuts-dialog.ui:46
+msgctxt "shortcut window"
+msgid "Show Help"
+msgstr "Köməyi göstər"
+
+#: data/ui/shortcuts-dialog.ui:52
+msgctxt "shortcut window"
+msgid "Open Menu"
+msgstr "Menyunu aç"
+
+#: data/ui/shortcuts-dialog.ui:58
+msgctxt "shortcut window"
+msgid "Quit"
+msgstr "Çıx"
+
+#: data/ui/shortcuts-dialog.ui:64
+msgctxt "shortcut window"
+msgid "Keyboard Shortcuts"
+msgstr "Klaviatura qısayolları"
+
+#: data/ui/shortcuts-dialog.ui:72
+msgctxt "shortcut window"
+msgid "Navigation"
+msgstr "Naviqasiya"
+
+#: data/ui/shortcuts-dialog.ui:75
+msgctxt "shortcut window"
+msgid "Next Room"
+msgstr "Növbəti otaq"
+
+#: data/ui/shortcuts-dialog.ui:81
+msgctxt "shortcut window"
+msgid "Previous Room"
+msgstr "Əvvəlki otaq"
+
+#: data/ui/shortcuts-dialog.ui:87
+msgctxt "shortcut window"
+msgid "Next Room with Unread Messages"
+msgstr "Oxunmamış mesajı olan növbəti otaq"
+
+#: data/ui/shortcuts-dialog.ui:93
+msgctxt "shortcut window"
+msgid "Previous Room with Unread Messages"
+msgstr "Oxunmamış mesajı olan əvvəlki otaq"
+
+#: data/ui/shortcuts-dialog.ui:99
+msgctxt "shortcut window"
+msgid "First Room"
+msgstr "İlk otaq"
+
+#: data/ui/shortcuts-dialog.ui:105
+msgctxt "shortcut window"
+msgid "Last Room"
+msgstr "Son otaq"
+
+#: data/ui/shortcuts-dialog.ui:111
+msgctxt "shortcut window"
+msgid "First – Ninth Room"
+msgstr "Birinci – doqquzuncu otaq"
+
+#: data/ui/user-details.ui:33
+msgid "Loading details"
+msgstr "Təfərrüatlar yüklənir"
+
+#: data/ui/user-details.ui:62
+msgid "Last Activity:"
+msgstr "Son fəaliyyət:"
+
+#: data/ui/user-details.ui:153
+msgid "Will notify if user appears online."
+msgstr "İstifadəçi onlayn olduqda bildiriş gələcək."
+
+#: data/ui/user-details.ui:175
+msgid "Start Conversation"
+msgstr "Söhbətə başla"
+
+#: data/ui/user-list.ui:36
+msgid "No Results"
+msgstr "Nəticə tapılmadı"
+
+#: src/application.js:73
+msgid "Start Telepathy client"
+msgstr "Telepathy müştərisini başlat"
+
+#: src/application.js:78
+msgid "Start in debug mode"
+msgstr "Sazlama rejimində başlat"
+
+#: src/application.js:81
+msgid "Allow running alongside another instance"
+msgstr "Başqa nüsxə ilə yanaşı işləməyə icazə ver"
+
+#: src/application.js:84
+msgid "Print version and exit"
+msgstr "Versiyanı göstər və çıx"
+
+#: src/application.js:531 src/utils.js:280
+msgid "Failed to open link"
+msgstr "Keçidi açmaq mümkün olmadı"
+
+#: src/application.js:798
+#, javascript-format
+msgid "%s removed."
+msgstr "%s silindi."
+
+#: src/application.js:799
+msgid "Undo"
+msgstr "Geri qaytar"
+
+#: src/application.js:884
+msgid "translator-credits"
+msgstr "Ramal Rahimov <jhonaluman@gmail.com>"
+
+#: src/chatView.js:195
+msgid "New Messages"
+msgstr "Yeni mesajlar"
+
+#: src/chatView.js:811
+msgid "Open Link"
+msgstr "Keçidi aç"
+
+#: src/chatView.js:813
+msgid "Copy Link Address"
+msgstr "Keçidin ünvanını kopyala"
+
+#: src/chatView.js:1012
+#, javascript-format
+msgid "%s is now known as %s"
+msgstr "%s indi %s adlanır"
+
+#: src/chatView.js:1017
+#, javascript-format
+msgid "%s has disconnected"
+msgstr "%s bağlantını kəsdi"
+
+#: src/chatView.js:1026
+#, javascript-format
+msgid "%s has been kicked by %s"
+msgstr "%s istifadəçisini %s qovdu"
+
+#: src/chatView.js:1027
+#, javascript-format
+msgid "%s has been kicked"
+msgstr "%s qovuldu"
+
+#: src/chatView.js:1034
+#, javascript-format
+msgid "%s has been banned by %s"
+msgstr "%s istifadəçisinə %s qadağa qoydu"
+
+#: src/chatView.js:1035
+#, javascript-format
+msgid "%s has been banned"
+msgstr "%s istifadəçisinə qadağa qoyuldu"
+
+#: src/chatView.js:1040
+#, javascript-format
+msgid "%s joined"
+msgstr "%s qoşuldu"
+
+#: src/chatView.js:1045
+#, javascript-format
+msgid "%s left"
+msgstr "%s çıxdı"
+
+#: src/chatView.js:1142
+#, javascript-format
+msgid "%d user joined"
+msgid_plural "%d users joined"
+msgstr[0] "%d istifadəçi qoşuldu"
+msgstr[1] "%d istifadəçi qoşuldu"
+
+#: src/chatView.js:1149
+#, javascript-format
+msgid "%d user left"
+msgid_plural "%d users left"
+msgstr[0] "%d istifadəçi çıxdı"
+msgstr[1] "%d istifadəçi çıxdı"
+
+#: src/connections.js:65
+msgid "Already added"
+msgstr "Artıq əlavə edilib"
+
+#: src/connections.js:123
+msgid "No results."
+msgstr "Nəticə yoxdur."
+
+#: src/connections.js:518
+#, javascript-format
+msgid "“%s” Properties"
+msgstr "“%s” xüsusiyyətləri"
+
+#: src/connections.js:549
+msgid "Polari disconnected due to a network error. Please check if the address field is correct."
+msgstr "Şəbəkə xətasına görə Polari-nin bağlantısı kəsildi. Ünvan sahəsinin düzgün olduğunu yoxlayın."
+
+#: src/entryArea.js:380
+#, javascript-format
+msgid "Paste %s line of text to public paste service?"
+msgid_plural "Paste %s lines of text to public paste service?"
+msgstr[0] "%s mətn sətri açıq yapışdırma xidmətinə yerləşdirilsin?"
+msgstr[1] "%s mətn sətri açıq yapışdırma xidmətinə yerləşdirilsin?"
+
+#: src/entryArea.js:385
+#, javascript-format
+msgid "Uploading %s line of text to public paste service…"
+msgid_plural "Uploading %s lines of text to public paste service…"
+msgstr[0] "%s mətn sətri açıq yapışdırma xidmətinə yüklənir…"
+msgstr[1] "%s mətn sətri açıq yapışdırma xidmətinə yüklənir…"
+
+#: src/entryArea.js:392
+msgid "Upload image to public paste service?"
+msgstr "Şəkil açıq yapışdırma xidmətinə yüklənsin?"
+
+#: src/entryArea.js:393
+msgid "Uploading image to public paste service…"
+msgstr "Şəkil açıq yapışdırma xidmətinə yüklənir…"
+
+#. Translators: %s is a filename
+#: src/entryArea.js:410
+#, javascript-format
+msgid "Upload “%s” to public paste service?"
+msgstr "“%s” açıq yapışdırma xidmətinə yüklənsin?"
+
+#. Translators: %s is a filename
+#: src/entryArea.js:412
+#, javascript-format
+msgid "Uploading “%s” to public paste service…"
+msgstr "“%s” açıq yapışdırma xidmətinə yüklənir…"
+
+#. translators: %s is a nick, #%s a channel
+#: src/entryArea.js:421
+#, javascript-format
+msgid "%s in #%s"
+msgstr "%s, #%s"
+
+#: src/entryArea.js:423
+#, javascript-format
+msgid "Paste from %s"
+msgstr "%s istifadəçisindən yapışdırma"
+
+#: src/initialSetup.js:92
+msgid "_Back"
+msgstr "_Geri"
+
+#: src/initialSetup.js:93
+msgid "_Done"
+msgstr "_Hazırdır"
+
+#: src/initialSetup.js:93
+msgid "_Next"
+msgstr "_Növbəti"
+
+#. commands that would be nice to support:
+#. AWAY: N_("/AWAY [<message>] — sets or unsets away message"),
+#. LIST: N_("/LIST [<channel>] — lists stats on <channel>, or all channels on the server"),
+#. MODE: "/MODE <mode> <nick|channel> — ",
+#. NOTICE: N_("/NOTICE <nick|channel> <message> — sends notice to <nick|channel>"),
+#. OP: N_("/OP <nick> — gives channel operator status to <nick>"),
+#: src/ircParser.js:34
+msgid "/CLOSE [<channel>] [<reason>] — closes <channel>, by default the current one"
+msgstr "/CLOSE [<kanal>] [<səbəb>] — <kanal> kanalını bağlayır, standart olaraq cari kanalı"
+
+#: src/ircParser.js:35
+msgid "/HELP [<command>] — displays help for <command>, or a list of available commands"
+msgstr "/HELP [<əmr>] — <əmr> üçün köməyi və ya əlçatan əmrlərin siyahısını göstərir"
+
+#: src/ircParser.js:36
+msgid "/INVITE <nick> [<channel>] — invites <nick> to <channel>, or the current one"
+msgstr "/INVITE <ləqəb> [<kanal>] — <ləqəb> istifadəçisini <kanal> kanalına və ya cari kanala dəvət edir"
+
+#: src/ircParser.js:37
+msgid "/JOIN <channel> — joins <channel>"
+msgstr "/JOIN <kanal> — <kanal> kanalına qoşulur"
+
+#: src/ircParser.js:38
+msgid "/KICK <nick> — kicks <nick> from current channel"
+msgstr "/KICK <ləqəb> — <ləqəb> istifadəçisini cari kanaldan qovur"
+
+#: src/ircParser.js:39
+msgid "/ME <action> — sends <action> to the current channel"
+msgstr "/ME <gedişat> — <gedişat> mətnini cari kanala göndərir"
+
+#: src/ircParser.js:40
+msgid "/MSG <nick> [<message>] — sends a private message to <nick>"
+msgstr "/MSG <ləqəb> [<mesaj>] — <ləqəb> istifadəçisinə şəxsi mesaj göndərir"
+
+#: src/ircParser.js:41
+msgid "/NAMES — lists users on the current channel"
+msgstr "/NAMES — cari kanaldakı istifadəçiləri sadalayır"
+
+#: src/ircParser.js:42
+msgid "/NICK <nickname> — sets your nick to <nickname>"
+msgstr "/NICK <ləqəb> — ləqəbinizi <ləqəb> olaraq təyin edir"
+
+#: src/ircParser.js:43
+msgid "/PART [<channel>] [<reason>] — leaves <channel>, by default the current one"
+msgstr "/PART [<kanal>] [<səbəb>] — <kanal> kanalından çıxır, standart olaraq cari kanaldan"
+
+#: src/ircParser.js:44
+msgid "/QUERY <nick> — opens a private conversation with <nick>"
+msgstr "/QUERY <ləqəb> — <ləqəb> istifadəçisi ilə şəxsi söhbət açır"
+
+#: src/ircParser.js:45
+msgid "/QUIT [<reason>] — disconnects from the current server"
+msgstr "/QUIT [<səbəb>] — cari serverlə bağlantını kəsir"
+
+#: src/ircParser.js:46
+msgid "/SAY <text> — sends <text> to the current room/contact"
+msgstr "/SAY <mətn> — <mətn> mətnini cari otağa/kontakta göndərir"
+
+#: src/ircParser.js:47
+msgid "/TOPIC <topic> — sets the topic to <topic>, or shows the current one"
+msgstr "/TOPIC <mövzu> — mövzunu <mövzu> olaraq təyin edir və ya cari mövzunu göstərir"
+
+#: src/ircParser.js:48
+msgid "/WHOIS <nick> — requests information on <nick>"
+msgstr "/WHOIS <ləqəb> — <ləqəb> haqqında məlumat istəyir"
+
+#: src/ircParser.js:51
+msgid "Unknown command — try /HELP for a list of available commands"
+msgstr "Naməlum əmr — əlçatan əmrlərin siyahısı üçün /HELP yazın"
+
+#: src/ircParser.js:104
+msgid "Known commands:"
+msgstr "Məlum əmrlər:"
+
+#: src/ircParser.js:275
+msgid "No topic set"
+msgstr "Mövzu təyin edilməyib"
+
+#: src/ircParser.js:312
+#, javascript-format
+msgid "User: %s - Last activity: %s"
+msgstr "İstifadəçi: %s - Son fəaliyyət: %s"
+
+#: src/ircParser.js:365
+#, javascript-format
+msgid "Usage: %s"
+msgstr "İstifadə: %s"
+
+#: src/mainWindow.js:88
+#, javascript-format
+msgid "Search for “%s”"
+msgstr "“%s” axtar"
+
+#: src/mainWindow.js:314
+#, javascript-format
+msgid "%d user"
+msgid_plural "%d users"
+msgstr[0] "%d istifadəçi"
+msgstr[1] "%d istifadəçi"
+
+#: src/roomList.js:289
+msgid "Leave chatroom"
+msgstr "Çat otağından çıx"
+
+#: src/roomList.js:289
+msgid "End conversation"
+msgstr "Söhbəti bitir"
+
+#: src/roomList.js:311
+msgid "Unmute"
+msgstr "Səsi aç"
+
+#: src/roomList.js:315
+msgid "Mute"
+msgstr "Səssiz et"
+
+#: src/roomList.js:480
+#, javascript-format
+msgid "Network %s has an error"
+msgstr "%s şəbəkəsində xəta var"
+
+#. Translators: This is an account name followed by a
+#. server address, e.g. "Libera (irc.libera.chat)"
+#: src/roomList.js:538
+#, javascript-format
+msgid "%s (%s)"
+msgstr "%s (%s)"
+
+#: src/roomList.js:546
+msgid "Connection Problem"
+msgstr "Bağlantı problemi"
+
+#: src/roomList.js:563
+msgid "Connected"
+msgstr "Qoşulub"
+
+#: src/roomList.js:565
+msgid "Connecting…"
+msgstr "Qoşulur…"
+
+#: src/roomList.js:567 src/userList.js:394
+msgid "Offline"
+msgstr "Oflayn"
+
+#: src/roomList.js:569
+msgid "Unknown"
+msgstr "Naməlum"
+
+#: src/roomList.js:588
+#, javascript-format
+msgid "Could not connect to %s in a safe way."
+msgstr "%s şəbəkəsinə təhlükəsiz şəkildə qoşulmaq mümkün olmadı."
+
+#: src/roomList.js:591
+#, javascript-format
+msgid "%s requires a password."
+msgstr "%s şifrə tələb edir."
+
+#: src/roomList.js:597
+#, javascript-format
+msgid "Could not connect to %s. The server is busy."
+msgstr "%s şəbəkəsinə qoşulmaq mümkün olmadı. Server məşğuldur."
+
+#: src/roomList.js:600
+#, javascript-format
+msgid "Could not connect to %s."
+msgstr "%s şəbəkəsinə qoşulmaq mümkün olmadı."
+
+#: src/roomStack.js:179
+msgid "Should the password be saved?"
+msgstr "Şifrə saxlanılsın?"
+
+#: src/roomStack.js:181 src/telepathyClient.js:707
+#, javascript-format
+msgid "Identification will happen automatically the next time you connect to %s"
+msgstr "%s şəbəkəsinə növbəti dəfə qoşulduqda özünüzü tanıtma avtomatik baş verəcək"
+
+#: src/roomStack.js:189
+msgid "_Save Password"
+msgstr "Şifrəni _saxla"
+
+#: src/roomStack.js:218
+msgid "Failed to join the room"
+msgstr "Otağa qoşulmaq mümkün olmadı"
+
+#: src/roomStack.js:222
+msgid "_Retry"
+msgstr "_Yenidən cəhd et"
+
+#: src/roomStack.js:245
+msgid "The room is full."
+msgstr "Otaq doludur."
+
+#: src/roomStack.js:248
+msgid "You have been banned from the room."
+msgstr "Bu otaqda sizə qadağa qoyulub."
+
+#: src/roomStack.js:251
+msgid "The room is invite-only."
+msgstr "Otağa yalnız dəvətlə girmək olar."
+
+#: src/roomStack.js:254
+msgid "You have been kicked from the room."
+msgstr "Otaqdan qovulmusunuz."
+
+#: src/roomStack.js:257
+msgid "It is not possible to join the room now, but you can retry later."
+msgstr "Hazırda otağa qoşulmaq mümkün deyil, sonra yenidən cəhd edə bilərsiniz."
+
+#: src/roomStack.js:279
+msgid "Join a room using the + button."
+msgstr "+ düyməsi ilə otağa qoşulun."
+
+#: src/telepathyClient.js:510
+msgid "Good Bye"
+msgstr "Sağ olun"
+
+#. Translators: Those are a botname and an accountName, e.g.
+#. "Save NickServ password for Libera"
+#: src/telepathyClient.js:705
+#, javascript-format
+msgid "Save %s password for %s?"
+msgstr "%2$s üçün %1$s şifrəsi saxlanılsın?"
+
+#: src/telepathyClient.js:710
+msgid "Save"
+msgstr "Saxla"
+
+#. Translators: This is the title of the notification announcing a newly
+#. received message, in the form "user-nickname in room-display-name"
+#: src/telepathyClient.js:778
+#, javascript-format
+msgid "%s in %s"
+msgstr "%s, %s"
+
+#: src/userList.js:390
+msgid "Available in another room."
+msgstr "Başqa otaqda əlçatandır."
+
+#: src/userList.js:392
+msgid "Online"
+msgstr "Onlayn"
+
+#: src/userTracker.js:376
+msgid "User is online"
+msgstr "İstifadəçi onlayndır"
+
+#: src/userTracker.js:377
+#, javascript-format
+msgid "User %s is now online."
+msgstr "%s istifadəçisi indi onlayndır."
+
+#: src/utils.js:140
+#, javascript-format
+msgid "Polari server password for %s"
+msgstr "%s üçün Polari server şifrəsi"
+
+#: src/utils.js:150
+#, javascript-format
+msgid "Polari NickServ password for %s"
+msgstr "%s üçün Polari NickServ şifrəsi"
+
+#: src/utils.js:419
+msgid "Now"
+msgstr "İndi"
+
+#: src/utils.js:422
+msgid "Unavailable"
+msgstr "Əlçatan deyil"
+
+#: src/utils.js:426
+#, javascript-format
+msgid "%d second ago"
+msgid_plural "%d seconds ago"
+msgstr[0] "%d saniyə əvvəl"
+msgstr[1] "%d saniyə əvvəl"
+
+#: src/utils.js:433
+#, javascript-format
+msgid "%d minute ago"
+msgid_plural "%d minutes ago"
+msgstr[0] "%d dəqiqə əvvəl"
+msgstr[1] "%d dəqiqə əvvəl"
+
+#: src/utils.js:440
+#, javascript-format
+msgid "%d hour ago"
+msgid_plural "%d hours ago"
+msgstr[0] "%d saat əvvəl"
+msgstr[1] "%d saat əvvəl"
+
+#: src/utils.js:447
+#, javascript-format
+msgid "%d day ago"
+msgid_plural "%d days ago"
+msgstr[0] "%d gün əvvəl"
+msgstr[1] "%d gün əvvəl"
+
+#: src/utils.js:454
+#, javascript-format
+msgid "%d week ago"
+msgid_plural "%d weeks ago"
+msgstr[0] "%d həftə əvvəl"
+msgstr[1] "%d həftə əvvəl"
+
+#: src/utils.js:460
+#, javascript-format
+msgid "%d month ago"
+msgid_plural "%d months ago"
+msgstr[0] "%d ay əvvəl"
+msgstr[1] "%d ay əvvəl"
+
+#. today
+#. Translators: Time in 24h format
+#: src/utils.js:492
+msgid "%H∶%M"
+msgstr "%H∶%M"
+
+#. yesterday
+#. Translators: this is the word "Yesterday" followed by a
+#. time string in 24h format. i.e. "Yesterday, 14:30"
+#: src/utils.js:497
+#, no-c-format
+msgid "Yesterday, %H∶%M"
+msgstr "Dünən, %H∶%M"
+
+#. this week
+#. Translators: this is the week day name followed by a time
+#. string in 24h format. i.e. "Monday, 14:30"
+#: src/utils.js:502
+#, no-c-format
+msgid "%A, %H∶%M"
+msgstr "%A, %H∶%M"
+
+#. this year
+#. Translators: this is the month name and day number
+#. followed by a time string in 24h format.
+#. i.e. "May 25, 14:30"
+#: src/utils.js:508
+#, no-c-format
+msgid "%B %d, %H∶%M"
+msgstr "%d %B, %H∶%M"
+
+#. before this year
+#. Translators: this is the month name, day number, year
+#. number followed by a time string in 24h format.
+#. i.e. "May 25 2012, 14:30"
+#: src/utils.js:514
+#, no-c-format
+msgid "%B %d %Y, %H∶%M"
+msgstr "%d %B %Y, %H∶%M"
+
+#. eslint-disable-next-line no-lonely-if
+#. today
+#. Translators: Time in 12h format
+#: src/utils.js:520
+msgid "%l∶%M %p"
+msgstr "%l∶%M %p"
+
+#. yesterday
+#. Translators: this is the word "Yesterday" followed by a
+#. time string in 12h format. i.e. "Yesterday, 2:30 pm"
+#: src/utils.js:525
+#, no-c-format
+msgid "Yesterday, %l∶%M %p"
+msgstr "Dünən, %l∶%M %p"
+
+#. this week
+#. Translators: this is the week day name followed by a time
+#. string in 12h format. i.e. "Monday, 2:30 pm"
+#: src/utils.js:530
+#, no-c-format
+msgid "%A, %l∶%M %p"
+msgstr "%A, %l∶%M %p"
+
+#. this year
+#. Translators: this is the month name and day number
+#. followed by a time string in 12h format.
+#. i.e. "May 25, 2:30 pm"
+#: src/utils.js:536
+#, no-c-format
+msgid "%B %d, %l∶%M %p"
+msgstr "%d %B, %l∶%M %p"
+
+#. before this year
+#. Translators: this is the month name, day number, year
+#. number followed by a time string in 12h format.
+#. i.e. "May 25 2012, 2:30 pm"
+#: src/utils.js:542
+#, no-c-format
+msgid "%B %d %Y, %l∶%M %p"
+msgstr "%d %B %Y, %l∶%M %p"
